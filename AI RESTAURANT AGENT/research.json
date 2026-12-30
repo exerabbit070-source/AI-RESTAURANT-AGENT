@@ -1,0 +1,129 @@
+{
+  "restaurant_name": "Golden Bite's",
+  "description": "A fictional restaurant knowledge base created for an educational AI agent assignment. All details are sample data.",
+  "opening_hours": {
+    "monday": {
+      "open": "11:00",
+      "close": "22:00"
+    },
+    "tuesday": {
+      "open": "11:00",
+      "close": "22:00"
+    },
+    "wednesday": {
+      "open": "11:00",
+      "close": "22:00"
+    },
+    "thursday": {
+      "open": "11:00",
+      "close": "22:00"
+    },
+    "friday": {
+      "open": "11:00",
+      "close": "23:00"
+    },
+    "saturday": {
+      "open": "12:00",
+      "close": "23:00"
+    },
+    "sunday": {
+      "open": "12:00",
+      "close": "22:00"
+    }
+  },
+  "menu": [
+    {
+      "name": "Classic Beef Burger",
+      "price": 850,
+      "category": "Burger",
+      "description": "Beef patty, lettuce, tomato, and house sauce."
+    },
+    {
+      "name": "Crispy Chicken Burger",
+      "price": 750,
+      "category": "Burger",
+      "description": "Crispy chicken, lettuce, and mayo."
+    },
+    {
+      "name": "Margherita Pizza",
+      "price": 1200,
+      "category": "Pizza",
+      "description": "Tomato sauce, mozzarella, and basil."
+    },
+    {
+      "name": "Pepperoni Pizza",
+      "price": 1450,
+      "category": "Pizza",
+      "description": "Tomato sauce, mozzarella, and pepperoni."
+    },
+    {
+      "name": "Chicken Alfredo Pasta",
+      "price": 1100,
+      "category": "Pasta",
+      "description": "Creamy Alfredo pasta with chicken."
+    },
+    {
+      "name": "French Fries",
+      "price": 350,
+      "category": "Side",
+      "description": "Golden salted fries."
+    },
+    {
+      "name": "Chocolate Brownie",
+      "price": 400,
+      "category": "Dessert",
+      "description": "Chocolate brownie dessert."
+    },
+    {
+      "name": "Lemon Mint",
+      "price": 300,
+      "category": "Drink",
+      "description": "Refreshing lemon and mint drink."
+    }
+  ],
+  "tables": [
+    {
+      "table_no": 1,
+      "seats": 2
+    },
+    {
+      "table_no": 2,
+      "seats": 2
+    },
+    {
+      "table_no": 3,
+      "seats": 4
+    },
+    {
+      "table_no": 4,
+      "seats": 4
+    },
+    {
+      "table_no": 5,
+      "seats": 6
+    },
+    {
+      "table_no": 6,
+      "seats": 8
+    }
+  ],
+  "delivery_areas": [
+    "Clifton",
+    "DHA Phase 2",
+    "DHA Phase 5",
+    "PECHS",
+    "Saddar"
+  ],
+  "policies": [
+    "Reservations hold a table for 90 minutes.",
+    "Bookings must be made during opening hours and cannot be in the past.",
+    "Delivery is available only in the listed delivery areas.",
+    "Menu prices are in Pakistani rupees (PKR) and are sample assignment prices.",
+    "The app records complaints only when a matching Order ID exists.",
+    "This educational prototype does not process real payments."
+  ],
+  "contact": {
+    "phone": "0300-0000000 (fictional)",
+    "email": "hello@goldenbites.example (fictional)"
+  }
+}
